@@ -1,0 +1,12 @@
+build/
+cmake-build-*/
+out/
+database/app.db
+.vscode/
+*.obj
+*.o
+*.exe
+*.pdb
+*.ilk
+*.log
+*.cache
