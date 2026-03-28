@@ -7,4 +7,4 @@ public:
     int run();
 };
 
-}  // namespace edu_social
+}  

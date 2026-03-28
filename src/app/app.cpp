@@ -46,4 +46,4 @@ int App::run() {
     return 0;
 }
 
-}  // namespace edu_social
+}  

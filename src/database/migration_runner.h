@@ -16,4 +16,4 @@ private:
     SQLiteConnection& connection_;
 };
 
-}  // namespace edu_social
+} 

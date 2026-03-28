@@ -32,4 +32,4 @@ void MigrationRunner::apply_schema(const std::string& schema_path) const {
     connection_.execute(schema_sql);
 }
 
-}  // namespace edu_social
+} 

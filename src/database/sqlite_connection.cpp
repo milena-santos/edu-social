@@ -54,4 +54,4 @@ sqlite3* SQLiteConnection::raw_handle() const {
     return handle_;
 }
 
-}  // namespace edu_social
+}
